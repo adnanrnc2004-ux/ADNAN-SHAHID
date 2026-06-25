@@ -1,0 +1,6 @@
+{
+  "name": "CareOps HHM Academy",
+  "description": "An interactive, case-based learning academy for Hospital Healthcare and Hospital Management (HHM), powered by an AI Professor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
